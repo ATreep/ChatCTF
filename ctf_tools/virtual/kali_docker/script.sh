@@ -1,0 +1,1 @@
+curl -i 'http://61.147.171.105:57036/file?filename=/welcome.txt&filehash=78311ce2f15a570e44e9252505a6a102'
