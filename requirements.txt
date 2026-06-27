@@ -7,3 +7,4 @@ langchain-mcp-adapters
 langgraph
 prompt-toolkit
 colorama
+gradio>=4.0,<7.0

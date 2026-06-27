@@ -1,7 +1,11 @@
 /ctf_tools/virtual/kali_docker/kali-cmd-image.tar.zst
 /venv/
 __pycache__/
+*.pyc
 .DS_Store
 /ctf_tools/rag/handbook/
 /.vscode/
 /model_conf.py
+.env
+.gradio/
+gradio_cached_examples/
